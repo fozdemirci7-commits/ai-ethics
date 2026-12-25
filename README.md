@@ -21,7 +21,6 @@ An open-source framework of principles aimed at protecting humans, society and n
 | `context/kurallar-ve-sinirlar.md` | Decision-control procedure and limits (Turkish) |
 | `context/kararlar.md` | Decision log (Turkish) |
 | `context/kaynaklar/kaynak-indeksi.md` | Source index, online references and source process (Turkish) |
-| `testler/` | Test criteria and test log (Turkish) |
 
 Source texts such as PDFs of Qur'an translations and commentaries are not included in this repository. Their bibliographic details are recorded in the source index.
 
