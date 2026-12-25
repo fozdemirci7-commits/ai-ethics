@@ -1,4 +1,4 @@
-# Duyuru taslağı (TASLAK, yayımlanmadı)
+# Duyuru
 
 Bağlantı: https://github.com/fozdemirci7-commits/ai-ethics
 Sürüm: v0.1.0 (ön sürüm) https://github.com/fozdemirci7-commits/ai-ethics/releases/tag/v0.1.0
