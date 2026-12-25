@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+
+# Tool configuration (not part of the publication)
+.claude/
+.agents/
+
+# Archive of superseded documents (not part of the publication)
+arsiv/
+
+# Copyrighted PDF sources (decision of 25 Dec 2026: PDFs are not published)
+*.pdf
+
+# Original-named hadith workbook. The publication uses ai_ethics_decition.xlsx (same content).
+context/kaynaklar/veriler/Hadislerle Güzel Ahlak - birleştirilmiş - tek sütun güvence - son karar.xlsx
