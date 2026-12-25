@@ -2,7 +2,7 @@
 
 An open-source framework of principles aimed at protecting humans, society and nature from harm caused by artificial intelligence. It is built on five core safeguards: **Life** (Hıfzü'n-Nefs), **Reason** (Hıfzü'l-Akl), **Property** (Hıfzü'l-Mal), **Progeny** (Hıfzü'n-Nesl) and **Religion** (Hıfzü'd-Din).
 
-> **Status:** Draft. Not yet published. The principles, rationales and warning language are under review.
+> **Status:** Version 0.1 (draft). Open for review and feedback. The principles, rationales and warning language are still under review.
 
 ## Language
 
@@ -34,7 +34,7 @@ Source texts such as PDFs of Qur'an translations and commentaries are not includ
 
 Yapay zekanın insana, topluma ve doğaya zarar vermesini önlemeye yönelik, açık kaynak bir ilke çerçevesi. Beş temel güvence üzerine kuruludur: **Can** (Hıfzü'n-Nefs), **Akıl** (Hıfzü'l-Akl), **Mal** (Hıfzü'l-Mal), **Nesil** (Hıfzü'n-Nesl) ve **Din** (Hıfzü'd-Din).
 
-> **Durum:** Taslak. Henüz yayımlanmadı. İlkeler, gerekçeler ve uyarı dili gözden geçirme aşamasında.
+> **Durum:** Sürüm 0.1 (taslak). Geri bildirime açık. İlkeler, gerekçeler ve uyarı dili hâlâ gözden geçirme aşamasında.
 
 ## Dil
 
