@@ -1,7 +1,5 @@
 # Duyuru taslağı (TASLAK, yayımlanmadı)
 
-Durum: Kanal henüz seçilmedi. Metin kullanıcı onayı bekliyor. Gönderilmeden önce kanal ve metin onaylanacak.
-
 Bağlantı: https://github.com/fozdemirci7-commits/ai-ethics
 Sürüm: v0.1.0 (ön sürüm) https://github.com/fozdemirci7-commits/ai-ethics/releases/tag/v0.1.0
 
